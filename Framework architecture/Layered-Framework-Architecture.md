@@ -19,7 +19,7 @@ Horizontal layers:
 
 Vertical layer:
 
-1. Framework Utilities Layer
+1. [Framework Utilities Layer][FrameworkUtilitiesLayerLink]
  
 These layers of abstraction in the architecture separate responsibilities, give flexibility to the framework and greatly reduce the maintenance and refactoring effort.
 
@@ -38,3 +38,4 @@ Investing development effort in keeping these layers properly separated will pay
 [TestScriptLayerLink]: https://github.com/jochenparm/GUI_Test_Framework/wiki/Test-Script-Layer
 [FunctionalLibrarySublayerLink]: https://github.com/jochenparm/GUI_Test_Framework/wiki/Functional-Library-Sublayer
 [UIMapSublayerLink]: https://github.com/jochenparm/GUI_Test_Framework/wiki/UI-Map-Sublayer
+[FrameworkUtilitiesLayerLink]: https://github.com/jochenparm/GUI_Test_Framework/wiki/Framework-Utilities-Layer
