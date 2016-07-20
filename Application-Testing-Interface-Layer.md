@@ -1,5 +1,7 @@
 # Application Testing Interface (ATI) Layer
 
+![Application Testing Interface (ATI) Layer](http://i.imgur.com/XcqCq5v.png)
+
 Principle:
 The ATI layer's responsibility lies with exposing a DSL (domain specific language) through which the SUT can be functionally driven.  
 

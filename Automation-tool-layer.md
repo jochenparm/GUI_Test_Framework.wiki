@@ -1,7 +1,9 @@
 # Automation Tool Layer
 
+![Automation Tool Layer](http://i.imgur.com/G1uBGK7.png)
+
 Principle:
-The responsibility of the automation tool layer is to expose an API to manipulate GUI elements.  
+The responsibility of the automation tool layer is to expose an API to manipulate GUI elements of the SUT.  
 The tool would, for instance, be able to find and interact with objects like buttons, tables, textboxes, ...
 
 Things to keep in mind when choosing a GUI automation tool:  
