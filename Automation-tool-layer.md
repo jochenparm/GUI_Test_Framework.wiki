@@ -4,11 +4,6 @@ The responsibility of the automation tool layer is to expose an API to manipulat
 The tool would, for instance, be able to find and interact with objects like buttons, tables, textboxes, ...
 
 Things to keep in mind when choosing a GUI automation tool:  
-- # Open or closed source
-
-
-
-
 - # Compatibility with the SUT's GUI framework  
 
 The tool should be compatible with the underlying GUI framework used by the SUT.  
@@ -21,8 +16,29 @@ However, in my personal experience, these tools often generate false positives a
 Furthermore, generating screenshots of all possible GUI elements in all of their possible states for every release of the SUT is no small feat.  
 Even in the case that both of the above problem would be mitigated, framework specific tools still have an edge over these general tools since they (should) support all manipulation and discovery possibilities that the GUI framework offers.  
 We could always homebrew a functional layer on top of one of these generalist automation tools to properly support all features a GUI framework offers (on an as-needed basis), but this could very well become a project of its own.  
-Final nail in the coffin for this type of generalist tools is that image recognition is still heavy on resources and typically a specialized automation tool's performance is vastly superior.  
+Final nail in the coffin for this type of generalist tools is that image recognition is heavy on resources and typically a specialized automation tool's performance is vastly superior.  
 These generalist automation tools are thus a last resort for our automation tool layer, only to be used if there's no appropriate framework-specific tool up to the job.
 
+- # API documentation
+
+A less obvious aspect is the available documentation for your tool of choice.  
+What use is an elaborate API if we don't know its expected behavior?  
+Not only the sunny-side scenario's should be documented, we also need to know what exceptions/return values/errors to expect when, for instance, a mapped GUI element couldn't be located or when we try to interact with a disabled/unavailable element.  
+It's been my experience that, regretfully, proper documentation is often the weakest aspect of automation tools.  
+Which brings us to the next point to consider...
+
+- # Open or closed source
+
+At first sight, it might seem unimportant whether your automation tool is open or closed source.  
+However, as mentioned above, documentation of these tools is often subpar or almost non-existent.  
+It is therefor a big advantage if the source code is available for us to understand the low-level details of the implemented behavior.  
+
+
 - # Active development
+
+Software contains bugs and these automation tools are no exception.  
+Ofcourse it is preferable if the tool you're using in your framework is still being actively developed.  
+In the case of open source software, you could even write your own bug fixes or feature extensions and issue a pull request!
+
+
 
