@@ -11,9 +11,9 @@ Horizontal layers:
 
 2. [Application Testing Interface (ATI) Layer][ATILayerLink]
 
-    * Functional Sublayer
+    * [Functional Library Sublayer][FunctionalLibrarySublayerLink]
 
-    * UI Map Sublayer
+    * [UI Map Sublayer][UIMapSublayerLink]
 
 3. [Test Script Layer][TestScriptLayerLink]
 
@@ -36,3 +36,5 @@ Investing development effort in keeping these layers properly separated will pay
 [AutomationToolLayerLink]: https://github.com/jochenparm/GUI_Test_Framework/wiki/Automation-tool-layer
 [ATILayerLink]: https://github.com/jochenparm/GUI_Test_Framework/wiki/Application-Testing-Interface-Layer
 [TestScriptLayerLink]: https://github.com/jochenparm/GUI_Test_Framework/wiki/Test-Script-Layer
+[FunctionalLibrarySublayerLink]: https://github.com/jochenparm/GUI_Test_Framework/wiki/Functional-Library-Sublayer
+[UIMapSublayerLink]: https://github.com/jochenparm/GUI_Test_Framework/wiki/UI-Map-Sublayer
