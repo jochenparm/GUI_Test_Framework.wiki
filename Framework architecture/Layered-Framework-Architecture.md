@@ -3,7 +3,7 @@
 ![Layered architecture](http://i.imgur.com/0Hzl8P8.png)
 
 Principle:  
-The architecture of the test framework is layered and consists of 3 horizontal and one vertical layers.  
+The architecture of the test framework is layered and consists of 3 horizontal layers and one vertical.  
 
 Horizontal layers:
 
