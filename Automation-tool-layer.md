@@ -31,14 +31,14 @@ Which brings us to the next point to consider...
 ####  Open or closed source
 
 At first sight, it might seem unimportant whether your automation tool is open or closed source.  
-However, as mentioned above, documentation of these tools is often subpar or almost non-existent.  
+However, as mentioned above, documentation of these tools is often sub par or almost non-existent.  
 It is therefor a big advantage if the source code is available for us to understand the low-level details of the implemented behavior.  
 
 
 ####  Active development
 
 Software contains bugs and these automation tools are no exception.  
-Ofcourse it is preferable if the tool you're using in your framework is still being actively developed.  
+Of course it is preferable if the tool you're using in your framework is still being actively developed.  
 In the case of open source software, you could even write your own bug fixes or feature extensions and issue a pull request!
 
 
