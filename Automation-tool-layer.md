@@ -1,5 +1,6 @@
 # Automation Tool Layer
 
+Principle:
 The responsibility of the automation tool layer is to expose an API to manipulate GUI elements.  
 The tool would, for instance, be able to find and interact with objects like buttons, tables, textboxes, ...
 

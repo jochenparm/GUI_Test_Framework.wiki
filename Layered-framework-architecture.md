@@ -3,19 +3,23 @@
 ![Layered architecture](http://i.imgur.com/0Hzl8P8.png)
 
 Principle:
-The architecture of the test framework is layered and consists of 3 horizontal layers:
+The architecture of the test framework is layered and consists of 3 horizontal and one vertical layers.
+
+Horizontal layers:
 
 1. Automation Tool Layer
 
 2. Application Testing Interface (ATI) Layer
 
-  * Functional Sublayer
+    * Functional Sublayer
 
-  * UI Map Sublayer
+    * UI Map Sublayer
 
 3. Test Script Layer
 
+Vertical layer:
 
+1. Framework Utilities
  
 These layers of abstraction in the architecture separate responsibilities, give flexibility to the framework and greatly reduce the maintenance and refactoring effort.
 
